@@ -1,8 +1,8 @@
-[![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/)
+[![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0-book)
 
 # Safha Naskh v1.0 · نسخ صفحة
 
-**[Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip)** · [Try the fonts](https://muchi211.github.io/Safha-Naskh/) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0)
+**[Open the live font tester](https://muchi211.github.io/Safha-Naskh/?v=1.0-book#meem)** · [Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0)
 
 Safha Naskh is an Arabic type family for books and video captions. It pairs a classical Naskh rhythm with open counters and space for vowel marks. The family includes Thin, Regular and Bold, plus a companion font for 126 honorifics.
 
@@ -10,7 +10,7 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 
 **نسخ صفحة** خطّ عربيّ للكتب ومقاطع الفيديو، بثلاثة أوزان. جرّب الرفيع للعناوين الكبيرة، والعادي للنصوص المشكولة، والعريض للكتابة على الفيديو. ثبّت الخطوط الأربعة، واختر «نسخ صفحة» للمتن، وخصّص خطّ Safha Honorifics لرموز الدعاء.
 
-[جرّب الخط](https://muchi211.github.io/Safha-Naskh/) · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf)
+**[جرّب الخط مباشرةً](https://muchi211.github.io/Safha-Naskh/?v=1.0-book#meem)** · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf)
 
 </div>
 
@@ -25,7 +25,7 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 | Bold · 700 | Captions and section headings | [TTF](fonts/SafhaNaskh-Bold.ttf) | [WOFF2](fonts/SafhaNaskh-Bold.woff2) |
 | [Safha Honorifics](https://muchi211.github.io/Safha-Naskh/#symbols) | Ornate and simplified symbols | [TTF](fonts/SafhaHonorifics-Regular.ttf) | [WOFF2](fonts/SafhaHonorifics-Regular.woff2) |
 
-Extract the ZIP and open **Try-Safha-v1.0.html** to try the fonts offline. Remove earlier Safha Naskh installations before installing the four TTF files. Restart your editor. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
+Extract the ZIP and open **Try-Safha-v1.0.html** to try the fonts offline. To use the fonts in your editor, install the four TTF files and restart the editor. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
 
 ## Letterforms in context
 
