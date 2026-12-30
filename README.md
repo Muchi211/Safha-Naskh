@@ -37,6 +37,10 @@ Extract the ZIP and open **Try-Safha-v1.0.html** to try the fonts offline. Remov
 
 [![Hamzah on its own and on every seat](previews/Hamzah.png)](https://muchi211.github.io/Safha-Naskh/#hamzah)
 
+[Compare the final yāʾ](https://muchi211.github.io/Safha-Naskh/#yeh) in فِي، يَكْفِي، الْمَشْيُ and عَلِيّ. The extra space is in the connecting stroke, so the two dots stay under the bowl.
+
+[![Final yāʾ in the earlier drawing and v1.0](previews/Yeh.png)](https://muchi211.github.io/Safha-Naskh/#yeh)
+
 Keep contextual alternates (`calt`) enabled for the raised join in فِي. The [letter chart](https://muchi211.github.io/Safha-Naskh/#showcase) shows 129 forms in each weight. Keep letter spacing at zero and try a line height of 1.75–1.9 for vocalized pages.
 
 [![Contextual and standard joins, followed by common endings](previews/Joins.png)](https://muchi211.github.io/Safha-Naskh/#yeh)
