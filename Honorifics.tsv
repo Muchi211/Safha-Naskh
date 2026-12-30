@@ -1,0 +1,64 @@
+Phrase	Form	Ornate	Simplified	Ornate alias in Safha Honorifics	Ornate SVG filename
+عزَّ وجلَّ		U+FDFF	U+EA00	U+E900	alh-azza-wa-jalla.svg
+جلَّ جلاله		U+FDFB	U+EA01	U+E901	alh-jalla-jalaluh.svg
+جلَّ وعلا		U+FBC3	U+EA02	U+E902	alh-jalla-wa-ala.svg
+سبحانه وتعالى		U+FDFE	U+EA03	U+E903	alh-subhanahu-wa-taala.svg
+تبارك وتعالى		U+FD4E	U+EA04	U+E904	alh-tabaraka-wa-taala.svg
+تعالى		U+E905	U+EA05	U+E905	alh-taala.svg
+صلى الله عليه وعلى آله		U+E906	U+EA06	U+E906	sal-sallallahu-alayhi-wa-ala-alih.svg
+صلى الله عليه وعلى آله وسلم		U+FDCC	U+EA07	U+E907	sal-sallallahu-alayhi-wa-ala-alihi-wa-sallam.svg
+صلى الله عليه وآله وسلم		U+FD4C	U+EA08	U+E908	sal-sallallahu-alayhi-wa-alihi-wa-sallam.svg
+صلى الله عليه وسلم	Rounded	U+FDFA	U+EA09	U+E909	sal-sallallahu-alayhi-wa-sallam-rounded.svg
+صلى الله عليه وسلم	Square	U+E90A	U+EA0A	U+E90A	sal-sallallahu-alayhi-wa-sallam-square.svg
+عليه الصلاة والسلام		U+FD4A	U+EA0B	U+E90B	slt-alayhi-assalatu-was-salam.svg
+عليها الصلاة والسلام		U+10ED1	U+EA0C	U+E90C	slt-alayha-assalatu-was-salam.svg
+عليه وعلى آله الصلاة والسلام		U+E90D	U+EA0D	U+E90D	slt-alayhi-wa-ala-alihi-assalatu-was-salam.svg
+عليهم الصلاة والسلام		U+10ED2	U+EA0E	U+E90E	slt-alayhim-assalatu-was-salam.svg
+عليهما الصلاة والسلام		U+10ED3	U+EA0F	U+E90F	slt-alayhima-assalatu-was-salam.svg
+عليه السلام		U+FD47	U+EA10	U+E910	slm-alayhi-assalam.svg
+عليها السلام		U+FD4D	U+EA11	U+E911	slm-alayha-assalam.svg
+عليهم السلام		U+FD48	U+EA12	U+E912	slm-alayhim-assalam.svg
+عليهما السلام		U+FD49	U+EA13	U+E913	slm-alayhima-assalam.svg
+صلوات الله عليه		U+E914	U+EA14	U+E914	slw-salawatullah-alayhi.svg
+صلوات الله عليها		U+E915	U+EA15	U+E915	slw-salawatullah-alayha.svg
+صلوات الله عليهم		U+E916	U+EA16	U+E916	slw-salawatullah-alayhim.svg
+صلوات الله عليهما		U+E917	U+EA17	U+E917	slw-salawatullah-alayhima.svg
+رضي الله عنه		U+FD41	U+EA18	U+E918	rad-radiyallahu-anhu.svg
+رضي الله عنها		U+FD42	U+EA19	U+E919	rad-radiyallahu-anha.svg
+رضي الله عنهم		U+FD43	U+EA1A	U+E91A	rad-radiyallahu-anhum.svg
+رضي الله عنهما		U+FD44	U+EA1B	U+E91B	rad-radiyallahu-anhuma.svg
+رضي الله عنهن		U+FD45	U+EA1C	U+E91C	rad-radiyallahu-anhunna.svg
+عليهم رضوان الله		U+E91D	U+EA1D	U+E91D	rad-alayhim-ridhwanullah.svg
+رحمه الله		U+FD40	U+EA1E	U+E91E	rhm-rahimahu-allah.svg
+رحمها الله		U+E91F	U+EA1F	U+E91F	rhm-rahimaha-allah.svg
+رحمهم الله		U+FD4F	U+EA20	U+E920	rhm-rahimahum-allah.svg
+رحمهما الله		U+FBC9	U+EA21	U+E921	rhm-rahimahuma-allah.svg
+رحمهن الله		U+E922	U+EA22	U+E922	rhm-rahimahunna-allah.svg
+رحمة الله عليه		U+FD90	U+EA23	U+E923	rmt-rahmatullah-alayhi.svg
+رحمة الله عليها		U+FD91	U+EA24	U+E924	rmt-rahmatullah-alayha.svg
+رحمة الله عليهم		U+FBC6	U+EA25	U+E925	rmt-rahmatullah-alayhim.svg
+رحمة الله عليهما		U+FBC7	U+EA26	U+E926	rmt-rahmatullah-alayhima.svg
+رحمة الله عليهن		U+E927	U+EA27	U+E927	rmt-rahmatullah-alayhinna.svg
+عليه الرحمة		U+FBD2	U+EA28	U+E928	rmt-alayhir-rahmah.svg
+عليها الرحمة		U+E929	U+EA29	U+E929	rmt-alayhar-rahmah.svg
+قدس سره		U+FD4B	U+EA2A	U+E92A	qds-quddisa-sirrahu.svg
+قدس الله سره		U+10ED4	U+EA2B	U+E92B	qds-qaddasallahu-sirrahu.svg
+قدس الله سرها		U+E92C	U+EA2C	U+E92C	qds-qaddasallahu-sirraha.svg
+قدس الله سرهم		U+E92D	U+EA2D	U+E92D	qds-qaddasallahu-sirrahum.svg
+قدس الله سرهما		U+E92E	U+EA2E	U+E92E	qds-qaddasallahu-sirrahuma.svg
+قدس سرهما		U+10ED6	U+EA2F	U+E92F	qds-quddisa-sirrahuma.svg
+قدس سرهم		U+10ED5	U+EA30	U+E930	qds-quddisa-sirrahum.svg
+قدست أسرارهم		U+10ED7	U+EA31	U+E931	qds-quddisat-asrarahum.svg
+حفظه الله		U+FBCC	U+EA32	U+E932	hfz-hafizahu-allah.svg
+حفظها الله		U+E933	U+EA33	U+E933	hfz-hafizaha-allah.svg
+حفظهما الله		U+E934	U+EA34	U+E934	hfz-hafizahumallah.svg
+حفظهم الله		U+E935	U+EA35	U+E935	hfz-hafizahumullah.svg
+أجّل الله فرجه		U+E936	U+EA36	U+E936	mix-ajjalallahu-farajah.svg
+غفر الله له		U+E937	U+EA37	U+E937	mix-gafarallahu.svg
+كرم الله وجهه		U+FDCE	U+EA38	U+E938	mix-karamallahu-wajhah.svg
+نفعنا الله به		U+E939	U+EA39	U+E939	mix-nafaanallahu-bihi.svg
+وفقه الله		U+E93A	U+EA3A	U+E93A	mix-waffaqahullahu.svg
+نوّر الله مرقده		U+10ED8	U+EA3B	U+E93B	mix-nawwarallahu-marqadahu.svg
+دامت بركاتهم		U+FBC4	U+EA3C	U+E93C	mix-damat-barakatihim.svg
+طاب ثراه		U+E93D	U+EA3D	U+E93D	mix-thaba-tsarahu.svg
+دام ظله		U+E93E	U+EA3E	U+E93E	mix-dama-zhilluhu.svg
