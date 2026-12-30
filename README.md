@@ -1,8 +1,8 @@
 [![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/)
 
-# Safha Naskh v1.0.1 · نسخ صفحة
+# Safha Naskh v1.0 · نسخ صفحة
 
-**[Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.1/Safha-Naskh-v1.0.1.zip)** · [Try the fonts](https://muchi211.github.io/Safha-Naskh/) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0.1)
+**[Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip)** · [Try the fonts](https://muchi211.github.io/Safha-Naskh/) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0)
 
 Safha Naskh is an Arabic type family for books and video captions. It pairs a classical Naskh rhythm with open counters and space for vowel marks. The family includes Thin, Regular and Bold, plus a companion font for 126 honorifics.
 
@@ -10,7 +10,7 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 
 **نسخ صفحة** خطّ عربيّ للكتب ومقاطع الفيديو، بثلاثة أوزان. جرّب الرفيع للعناوين الكبيرة، والعادي للنصوص المشكولة، والعريض للكتابة على الفيديو. ثبّت الخطوط الأربعة، واختر «نسخ صفحة» للمتن، وخصّص خطّ Safha Honorifics لرموز الدعاء.
 
-[جرّب الخط](https://muchi211.github.io/Safha-Naskh/) · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.1/Safha-Naskh-v1.0.1.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf)
+[جرّب الخط](https://muchi211.github.io/Safha-Naskh/) · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf)
 
 </div>
 
@@ -25,17 +25,17 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 | Bold · 700 | Captions and section headings | [TTF](fonts/SafhaNaskh-Bold.ttf) | [WOFF2](fonts/SafhaNaskh-Bold.woff2) |
 | [Safha Honorifics](https://muchi211.github.io/Safha-Naskh/#symbols) | Ornate and simplified symbols | [TTF](fonts/SafhaHonorifics-Regular.ttf) | [WOFF2](fonts/SafhaHonorifics-Regular.woff2) |
 
-Extract the ZIP and open **Try-Safha-v1.0.1.html** to try the fonts offline. Remove any earlier Safha test builds before installing the four TTF files. Restart your editor. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
+Extract the ZIP and open **Try-Safha-v1.0.html** to try the fonts offline. Remove earlier Safha Naskh installations before installing the four TTF files. Restart your editor. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
 
 ## Letterforms in context
 
-[Compare mīm and ḥāʾ](https://muchi211.github.io/Safha-Naskh/#meem) with contextual joins on and off. In v1.0.1, مُحَمَّدٌ, رَحْمَةٌ, أَحْمَدُ and الْحَمْدُ use the standard connected forms of ḥāʾ. These forms stay the same with contextual alternates on or off. Each letter keeps its own vowel marks. The Thin weight has slightly stronger fine strokes to keep its curves visible.
+[Compare mīm and ḥāʾ](https://muchi211.github.io/Safha-Naskh/#meem) with contextual joins on and off. In v1.0, مُحَمَّدٌ, رَحْمَةٌ, أَحْمَدُ and الْحَمْدُ use the standard connected forms of ḥāʾ. These forms stay the same with contextual alternates on or off. Each letter keeps its own vowel marks. The Thin weight has slightly stronger fine strokes to keep its curves visible.
 
-[![محمد and رحمة before and after the change](previews/Mohammad.png)](https://muchi211.github.io/Safha-Naskh/#meem)
+[![محمد and رحمة in Safha Naskh](previews/Mohammad.png)](https://muchi211.github.io/Safha-Naskh/#meem)
 
-[Try ʿayn and ghayn](https://muchi211.github.io/Safha-Naskh/#ayn) in all four positions. The isolated and initial forms have tighter curves. The medial and final forms keep their v1.0 outlines and spacing, and the ghayn dot keeps its original size.
+[Try ʿayn and ghayn](https://muchi211.github.io/Safha-Naskh/#ayn) in all four positions. The compact open forms pair with full heads in the middle and at the end of words. The final stroke curves up into a short tail.
 
-[![ʿAyn and ghayn in v1.0 and v1.0.1](previews/Ayn.png)](https://muchi211.github.io/Safha-Naskh/#ayn)
+[![ʿAyn and ghayn in all three weights](previews/Ayn.png)](https://muchi211.github.io/Safha-Naskh/#ayn)
 
 [![Mīm and ḥāʾ in محمد، أحمد، الحمد، محمود، رحمة](previews/Meem.png)](https://muchi211.github.io/Safha-Naskh/#meem)
 
@@ -45,7 +45,7 @@ Extract the ZIP and open **Try-Safha-v1.0.1.html** to try the fonts offline. Rem
 
 [Compare the final yāʾ](https://muchi211.github.io/Safha-Naskh/#yeh) in فِي، يَكْفِي، الْمَشْيُ and عَلِيّ. The extra space is in the connecting stroke, so the two dots stay under the bowl.
 
-[![Final yāʾ in the earlier drawing and v1.0](previews/Yeh.png)](https://muchi211.github.io/Safha-Naskh/#yeh)
+[![Final yāʾ in all three weights](previews/Yeh.png)](https://muchi211.github.io/Safha-Naskh/#yeh)
 
 Keep contextual alternates (`calt`) enabled for the raised join in فِي. The [letter chart](https://muchi211.github.io/Safha-Naskh/#showcase) shows 129 forms in each weight. Keep letter spacing at zero and try a line height of 1.75–1.9 for vocalized pages.
 
