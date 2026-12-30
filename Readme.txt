@@ -27,7 +27,8 @@ Choose Safha Naskh for the Arabic text. Some applications list Thin separately
 as Safha Naskh Thin or نسخ صفحة رفيع. Choose Bold from the style menu.
 
 In v1.0.1, the standard ḥāʾ connection appears in مُحَمَّدٌ and رَحْمَةٌ.
-The curves of ʿayn and ghayn are smaller in all four positions.
+The isolated and initial forms of ʿayn and ghayn have smaller curves.
+The middle and final forms retain their v1.0 drawings and spacing.
 
 Set a page or caption
 Use right-to-left Arabic composition, normal tracking, kerning and contextual

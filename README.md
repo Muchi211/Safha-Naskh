@@ -33,7 +33,7 @@ Extract the ZIP and open **Try-Safha-v1.0.1.html** to try the fonts offline. Rem
 
 [![محمد and رحمة before and after the change](previews/Mohammad.png)](https://muchi211.github.io/Safha-Naskh/#meem)
 
-[Try ʿayn and ghayn](https://muchi211.github.io/Safha-Naskh/#ayn) in all four positions. Their upper curves are smaller and the final bowls are shallower. The ghayn dot keeps its usual size.
+[Try ʿayn and ghayn](https://muchi211.github.io/Safha-Naskh/#ayn) in all four positions. The isolated and initial forms have tighter curves. The medial and final forms keep their v1.0 outlines and spacing, and the ghayn dot keeps its original size.
 
 [![ʿAyn and ghayn in v1.0 and v1.0.1](previews/Ayn.png)](https://muchi211.github.io/Safha-Naskh/#ayn)
 
