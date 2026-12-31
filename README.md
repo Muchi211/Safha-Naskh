@@ -1,8 +1,8 @@
-[![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0-book)
+[![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.1)
 
-# Safha Naskh v1.0 · نسخ صفحة
+# Safha Naskh v1.0.1 · نسخ صفحة
 
-**[Open the live font tester](https://muchi211.github.io/Safha-Naskh/?v=1.0-book#meem)** · [Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0)
+**[Open the live font tester](https://muchi211.github.io/Safha-Naskh/?v=1.0.1#alif)** · [Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.1/Safha-Naskh-v1.0.1.zip) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0.1)
 
 Safha Naskh is an Arabic type family for books and video captions. It pairs a classical Naskh rhythm with open counters and space for vowel marks. The family includes Thin, Regular and Bold, plus a companion font for 126 honorifics.
 
@@ -10,7 +10,7 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 
 **نسخ صفحة** خطّ عربيّ للكتب ومقاطع الفيديو، بثلاثة أوزان. جرّب الرفيع للعناوين الكبيرة، والعادي للنصوص المشكولة، والعريض للكتابة على الفيديو. ثبّت الخطوط الأربعة، واختر «نسخ صفحة» للمتن، وخصّص خطّ Safha Honorifics لرموز الدعاء.
 
-**[جرّب الخط مباشرةً](https://muchi211.github.io/Safha-Naskh/?v=1.0-book#meem)** · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0/Safha-Naskh-v1.0.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf)
+**[جرّب الخط مباشرةً](https://muchi211.github.io/Safha-Naskh/?v=1.0.1#alif)** · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.1/Safha-Naskh-v1.0.1.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1)
 
 </div>
 
@@ -25,11 +25,15 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 | Bold · 700 | Captions and section headings | [TTF](fonts/SafhaNaskh-Bold.ttf) | [WOFF2](fonts/SafhaNaskh-Bold.woff2) |
 | [Safha Honorifics](https://muchi211.github.io/Safha-Naskh/#symbols) | Ornate and simplified symbols | [TTF](fonts/SafhaHonorifics-Regular.ttf) | [WOFF2](fonts/SafhaHonorifics-Regular.woff2) |
 
-Extract the ZIP and open **Try-Safha-v1.0.html** to try the fonts offline. To use the fonts in your editor, install the four TTF files and restart the editor. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
+Extract the ZIP and open **Try-Safha-v1.0.1.html** to try the fonts offline. Install the four TTF files and restart your editor. If you already use Safha Naskh, replace the three text weights. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
 
 ## Letterforms in context
 
-[Compare mīm and ḥāʾ](https://muchi211.github.io/Safha-Naskh/#meem) with contextual joins on and off. In v1.0, مُحَمَّدٌ, رَحْمَةٌ, أَحْمَدُ and الْحَمْدُ use the standard connected forms of ḥāʾ. These forms stay the same with contextual alternates on or off. Each letter keeps its own vowel marks. The Thin weight has slightly stronger fine strokes to keep its curves visible.
+[Try alif and dots](https://muchi211.github.io/Safha-Naskh/?v=1.0.1#alif) in all three weights. Compare the tops of ا and ل in الْكِتَابُ, then look at how the dots sit over the bowl of ق and under the curve of ي.
+
+[![Alif and dot placement in Thin, Regular and Bold](previews/Alif.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.1#alif)
+
+[Compare mīm and ḥāʾ](https://muchi211.github.io/Safha-Naskh/#meem) with contextual joins on and off. In v1.0.1, مُحَمَّدٌ, رَحْمَةٌ, أَحْمَدُ and الْحَمْدُ use the standard connected forms of ḥāʾ. These forms stay the same with contextual alternates on or off. Each letter keeps its own vowel marks. The Thin weight has slightly stronger fine strokes to keep its curves visible.
 
 [![محمد and رحمة in Safha Naskh](previews/Mohammad.png)](https://muchi211.github.io/Safha-Naskh/#meem)
 
@@ -53,12 +57,12 @@ Keep contextual alternates (`calt`) enabled for the raised join in فِي. The [
 
 ## Read a page
 
-[Open the reading room](https://muchi211.github.io/Safha-Naskh/#library) to set a passage in your own size and weight. The [PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf) has three reading pages followed by three letter charts. Follow the gold references to the Arabic editions. [Source list](Readme.txt)
+[Open the reading room](https://muchi211.github.io/Safha-Naskh/#library) to set a passage in your own size and weight. The [PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1) has three reading pages followed by three letter charts. Follow the gold references to the Arabic editions. [Source list](Readme.txt)
 
 | [Muslim 2699](https://shamela.ws/book/1727/6787) · Ibn Rajab | [Bukhārī 71](https://shamela.ws/book/1681/135) · Ibn Ḥajar | [Bukhārī 5027](https://shamela.ws/book/1681/7490) · Ibn al-Qayyim |
 | --- | --- | --- |
-| [![الطريق إلى العلم](previews/Page-1.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf#page=1) | [![التفقه في الدين](previews/Page-2.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf#page=2) | [![تعلم القرآن وتعليمه](previews/Page-3.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf#page=3) |
-| [![Regular letter chart](previews/Page-4.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf#page=4) | [![Thin letter chart](previews/Page-5.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf#page=5) | [![Bold letter chart](previews/Page-6.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf#page=6) |
+| [![الطريق إلى العلم](previews/Page-1.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1#page=1) | [![التفقه في الدين](previews/Page-2.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1#page=2) | [![تعلم القرآن وتعليمه](previews/Page-3.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1#page=3) |
+| [![Regular letter chart](previews/Page-4.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1#page=4) | [![Thin letter chart](previews/Page-5.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1#page=5) | [![Bold letter chart](previews/Page-6.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.1#page=6) |
 
 ## Safha Honorifics · رموز الدعاء
 

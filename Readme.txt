@@ -1,5 +1,5 @@
 SAFHA NASKH   /   نَسْخُ صَفْحَة
-v1.0   ·   Thin 100   /   Regular 400   /   Bold 700   +   Safha Honorifics
+v1.0.1   ·   Thin 100   /   Regular 400   /   Bold 700   +   Safha Honorifics
 
 دليل سريع
 فُكَّ الضغط عن الحزمة، ثم افتح ملف التجربة في المتصفّح لمعاينة الخط من دون تثبيته.
@@ -12,21 +12,23 @@ Safha Honorifics. عند التصدير إلى ملف PDF، ضمِّن الخط�
 عند نشر الرموز، أضف صيغة النسبة الواردة في آخر الدليل إلى صفحة الحقوق أو وصف المقطع.
 
 Start here
-Open Try-Safha-v1.0.html in your browser after extracting the ZIP. It works
+Open Try-Safha-v1.0.1.html in your browser after extracting the ZIP. It works
 offline without installation. The reading PDF is in the specimens folder.
+Open Alif & Dots to see the alif next to lām and the dots in بَيِّنَةٌ and يَقِينٌ.
 Use the Mīm and Ḥāʾ sample to compare the connected forms in مُحَمَّدٌ and أَحْمَدُ.
 Try ʿAyn and Ghayn, Hamzah, Yāʾ and All forms, or enter your own text. Switch weights, adjust
 spacing or use the dark caption preview to judge contrast.
 
 Desktop installation
-Close your layout or video editor. If you installed a private Safha proof,
-uninstall that version first. It may have a higher internal version number.
+Close your layout or video editor. If Safha Naskh is already installed, replace
+its three text weights and reopen the editor. Safha Naskh Proof has a separate
+family name. Choose Safha Naskh for the release fonts.
 Install all four TTF files in the fonts folder. On Windows, open each file
 and choose Install. On macOS, use Font Book. Reopen your application.
 Choose Safha Naskh for the Arabic text. Some applications list Thin separately
 as Safha Naskh Thin or نسخ صفحة رفيع. Choose Bold from the style menu.
 
-In v1.0, the standard ḥāʾ connection appears in مُحَمَّدٌ and رَحْمَةٌ.
+In v1.0.1, the standard ḥāʾ connection appears in مُحَمَّدٌ and رَحْمَةٌ.
 The middle and final forms of ʿayn and ghayn have full heads and the final forms have short, rounded tails.
 
 Set a page or caption
