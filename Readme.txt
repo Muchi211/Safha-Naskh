@@ -1,12 +1,12 @@
 SAFHA NASKH   /   نَسْخُ صَفْحَة
-v1.0.4   ·   Thin 100   /   Regular 400   /   Bold 700   +   Safha Honorifics
+v1.0.5   ·   Thin 100   /   Regular 400   /   Bold 700   +   Safha Honorifics
 
 دليل سريع
 فُكَّ الضغط عن الحزمة، ثم افتح ملف التجربة في المتصفّح لمعاينة الخط من دون تثبيته.
 احذف النسخ التجريبية القديمة من الخط قبل التثبيت، وثبّت ملفّات الخطوط الأربعة
 بامتداد TTF. اختر «نسخ صفحة» للمتن. قد يظهر الوزن الرفيع في قائمة الخطوط
 باسم «نسخ صفحة رفيع». فعِّل البدائل السياقية لإظهار وصلة الميم بالحاء والجيم والخاء في «مُحَمَّدٌ» و«مُجَاهَدَةٌ» و«مُخْلِصٌ». عطِّلها لتجربة الوصلات المستوية.
-جرّب الياء المفردة وأخواتها والفاء والقاف في «رَأْيٌ» و«هُدًى» و«قَارِئٌ» و«فَقِيهٌ».
+قارن الياء المنفصلة في «الَّذِي» و«الْوَادِي» و«رَأْيٌ» بالياء المتصلة في «فِي» و«عَلِيٌّ».
 اختر Khāʾ لمعاينة موضع نقطة الخاء في «مُخْلِصٌ» و«مُخْتَصَرٌ» و«مَخْمَلٌ».
 جرّب المجموعة الأسلوبية العاشرة لفتح عين الميم في «مُحَمَّدٌ».
 جرّب الوزن العادي للمتن، والرفيع للعناوين الكبيرة، والعريض للكتابة على الفيديو.
@@ -15,10 +15,10 @@ Safha Honorifics. عند التصدير إلى ملف PDF، ضمِّن الخط�
 عند نشر الرموز، أضف صيغة النسبة الواردة في آخر الدليل إلى صفحة الحقوق أو وصف المقطع.
 
 Start here
-Open Try-Safha-v1.0.4.html in your browser after extracting the ZIP. It works
+Open Try-Safha-v1.0.5.html in your browser after extracting the ZIP. It works
 offline without installation. The reading PDF is in the specimens folder.
-Choose Yāʾ, Fāʾ & Qāf to check the smaller isolated forms in رَأْيٌ,
-هُدًى and قَارِئٌ and the openings in فَقِيهٌ and أُفُقٌ.
+Choose Yāʾ, Fāʾ & Qāf to compare the closer spacing in الَّذِي, الْوَادِي and رَأْيٌ
+with the connected yāʾ in فِي and عَلِيٌّ. Try هُدًى, قَارِئٌ, فَقِيهٌ and أُفُقٌ.
 Choose Khāʾ to see the higher dot in مُخْلِصٌ, مُخْتَصَرٌ and مَخْمَلٌ.
 Open Ḥarakāt to check vowels over dots, under letters and next to a shaddah.
 Use Mīm joins to compare مُحَمَّدٌ, مُجَاهَدَةٌ, مُخْلِصٌ and رَحْمَةٌ.

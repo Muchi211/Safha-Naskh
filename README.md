@@ -1,8 +1,8 @@
-[![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4)
+[![Safha Naskh · نسخ صفحة](previews/Cover.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5)
 
-# Safha Naskh v1.0.4 · نسخ صفحة
+# Safha Naskh v1.0.5 · نسخ صفحة
 
-**[Open the live font tester](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#yaa)** · [Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.4/Safha-Naskh-v1.0.4.zip) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0.4)
+**[Open the live font tester](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#yaa)** · [Download all four fonts](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.5/Safha-Naskh-v1.0.5.zip) · [Six-page PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5) · [Release notes](https://github.com/Muchi211/Safha-Naskh/releases/tag/v1.0.5)
 
 Safha Naskh is an Arabic type family for books and video captions. It pairs a classical Naskh rhythm with open counters and space for vowel marks. The family includes Thin, Regular and Bold, plus a companion font for 126 honorifics.
 
@@ -10,7 +10,7 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 
 **نسخ صفحة** خطّ عربيّ للكتب ومقاطع الفيديو، بثلاثة أوزان. جرّب الرفيع للعناوين الكبيرة، والعادي للنصوص المشكولة، والعريض للكتابة على الفيديو. ثبّت الخطوط الأربعة، واختر «نسخ صفحة» للمتن، وخصّص خطّ Safha Honorifics لرموز الدعاء.
 
-**[جرّب الخط مباشرةً](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#yaa)** · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.4/Safha-Naskh-v1.0.4.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4)
+**[جرّب الخط مباشرةً](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#yaa)** · [حمّل الحزمة](https://github.com/Muchi211/Safha-Naskh/releases/download/v1.0.5/Safha-Naskh-v1.0.5.zip) · [تصفّح النماذج](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5)
 
 </div>
 
@@ -25,35 +25,35 @@ Safha Naskh is an Arabic type family for books and video captions. It pairs a cl
 | Bold · 700 | Captions and section headings | [TTF](fonts/SafhaNaskh-Bold.ttf) | [WOFF2](fonts/SafhaNaskh-Bold.woff2) |
 | [Safha Honorifics](https://muchi211.github.io/Safha-Naskh/#symbols) | Ornate and simplified symbols | [TTF](fonts/SafhaHonorifics-Regular.ttf) | [WOFF2](fonts/SafhaHonorifics-Regular.woff2) |
 
-Extract the ZIP and open **Try-Safha-v1.0.4.html** to try the fonts offline. Install the four TTF files and restart your editor. If you already use Safha Naskh, replace the three text weights. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
+Extract the ZIP and open **Try-Safha-v1.0.5.html** to try the fonts offline. Install the four TTF files and restart your editor. If you already use Safha Naskh, replace the three text weights. Thin may appear as **Safha Naskh Thin** in the font menu. The [installation guide](Readme.txt) includes instructions in Arabic and English.
 
 ## Letterforms in context
 
-[Compare yāʾ, fāʾ and qāf](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#yaa) in رَأْيٌ, هُدًى, قَارِئٌ, فَقِيهٌ and أُفُقٌ. The smaller isolated ي, ى, ئ and Persian ی share a lower head and a rounded bowl. The openings in ف and ق are slightly smaller, including in the compact join in فِي. The connected Arabic ي keeps its familiar shape.
+[Compare yāʾ, fāʾ and qāf](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#yaa) in الَّذِي, الْوَادِي, رَأْيٌ, هُدًى, قَارِئٌ and فَقِيهٌ. The isolated ي, ى, ئ and Persian ی share a more even stroke through the bend. Each now sits a little closer to the preceding letter. The connected ي in فِي and عَلِيٌّ keeps its original shape and spacing.
 
-[![Yāʾ, fāʾ and qāf in the three weights](previews/Yaa-Fa-Qaf.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#yaa)
+[![Yāʾ, fāʾ and qāf in the three weights](previews/Yaa-Fa-Qaf.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#yaa)
 
-[Try khāʾ after mīm](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#kha) in مُخْلِصٌ, مُخْتَصَرٌ and مَخْمَلٌ. The dot sits higher over the curve of خ. Vowel marks move with the dot, including when the curve shortens before a second م.
+[Try khāʾ after mīm](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#kha) in مُخْلِصٌ, مُخْتَصَرٌ and مَخْمَلٌ. The dot sits higher over the curve of خ. Vowel marks move with the dot, including when the curve shortens before a second م.
 
-[![Khāʾ after mīm in Thin, Regular and Bold](previews/Khaa.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#kha)
+[![Khāʾ after mīm in Thin, Regular and Bold](previews/Khaa.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#kha)
 
-[Try the ḥarakāt](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#harakat) in بَيِّنَةٌ, يَقِينٌ and تَعَلُّمٌ. The vowels follow the strokes and dots of each letter. The shaddah has more room for a second mark, and the kasrah sits closer to the letter where space allows.
+[Try the ḥarakāt](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#harakat) in بَيِّنَةٌ, يَقِينٌ and تَعَلُّمٌ. The vowels follow the strokes and dots of each letter. The shaddah has more room for a second mark, and the kasrah sits closer to the letter where space allows.
 
-[![Vowels and mīm joins in all three weights](previews/Harakat.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#harakat)
+[![Vowels and mīm joins in all three weights](previews/Harakat.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#harakat)
 
-[Try alif and dots](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#alif) in all three weights. Compare the tops of ا and ل in الْكِتَابُ, then look at how the dots sit over the bowl of ق and under the curve of ي.
+[Try alif and dots](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#alif) in all three weights. Compare the tops of ا and ل in الْكِتَابُ, then look at how the dots sit over the bowl of ق and under the curve of ي.
 
-[![Alif and dot placement in Thin, Regular and Bold](previews/Alif.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#alif)
+[![Alif and dot placement in Thin, Regular and Bold](previews/Alif.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#alif)
 
-[Compare mīm joins](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#meem) in مُحَمَّدٌ, مُجَاهَدَةٌ and مُخْلِصٌ. The same compact initial م sits above a low curve in all three pairs. The stroke shortens before a second م, as in مَحْمُودٌ. The joins in رَحْمَةٌ and أَحْمَدُ stay unchanged. Select **Open mīm** to give the head a small opening. In desktop apps, enable Stylistic Set 10 (`ss10`) together with contextual alternates. Switch off **Contextual joins** to compare the flatter connections. The letters and vowels stay individually editable.
+[Compare mīm joins](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#meem) in مُحَمَّدٌ, مُجَاهَدَةٌ and مُخْلِصٌ. The same compact initial م sits above a low curve in all three pairs. The stroke shortens before a second م, as in مَحْمُودٌ. The joins in رَحْمَةٌ and أَحْمَدُ stay unchanged. Select **Open mīm** to give the head a small opening. In desktop apps, enable Stylistic Set 10 (`ss10`) together with contextual alternates. Switch off **Contextual joins** to compare the flatter connections. The letters and vowels stay individually editable.
 
-[![محمد and رحمة in Safha Naskh](previews/Mohammad.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#meem)
+[![محمد and رحمة in Safha Naskh](previews/Mohammad.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#meem)
 
 [Try ʿayn and ghayn](https://muchi211.github.io/Safha-Naskh/#ayn) in all four positions. The compact open forms pair with full heads in the middle and at the end of words. The final stroke curves up into a short tail.
 
 [![ʿAyn and ghayn in all three weights](previews/Ayn.png)](https://muchi211.github.io/Safha-Naskh/#ayn)
 
-[![Mīm and ḥāʾ in محمد، أحمد، الحمد، محمود، رحمة](previews/Meem.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.4#meem)
+[![Mīm and ḥāʾ in محمد، أحمد، الحمد، محمود، رحمة](previews/Meem.png)](https://muchi211.github.io/Safha-Naskh/?v=1.0.5#meem)
 
 [Try the hamzah](https://muchi211.github.io/Safha-Naskh/#hamzah) above and below alif, on wāw and yāʾ, and on its own. Compare the marks in أَحْمَدُ, بِإِذْنِهِ, سُئِلَ and شَيْءٌ.
 
@@ -69,12 +69,12 @@ Keep contextual alternates (`calt`) enabled for the raised join in فِي. The [
 
 ## Read a page
 
-[Open the reading room](https://muchi211.github.io/Safha-Naskh/#library) to set a passage in your own size and weight. The [PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4) has three reading pages followed by three letter charts. Follow the gold references to the Arabic editions. [Source list](Readme.txt)
+[Open the reading room](https://muchi211.github.io/Safha-Naskh/#library) to set a passage in your own size and weight. The [PDF](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5) has three reading pages followed by three letter charts. Follow the gold references to the Arabic editions. [Source list](Readme.txt)
 
 | [Muslim 2699](https://shamela.ws/book/1727/6787) · Ibn Rajab | [Bukhārī 71](https://shamela.ws/book/1681/135) · Ibn Ḥajar | [Bukhārī 5027](https://shamela.ws/book/1681/7490) · Ibn al-Qayyim |
 | --- | --- | --- |
-| [![الطريق إلى العلم](previews/Page-1.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4#page=1) | [![التفقه في الدين](previews/Page-2.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4#page=2) | [![تعلم القرآن وتعليمه](previews/Page-3.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4#page=3) |
-| [![Regular letter chart](previews/Page-4.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4#page=4) | [![Thin letter chart](previews/Page-5.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4#page=5) | [![Bold letter chart](previews/Page-6.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.4#page=6) |
+| [![الطريق إلى العلم](previews/Page-1.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5#page=1) | [![التفقه في الدين](previews/Page-2.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5#page=2) | [![تعلم القرآن وتعليمه](previews/Page-3.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5#page=3) |
+| [![Regular letter chart](previews/Page-4.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5#page=4) | [![Thin letter chart](previews/Page-5.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5#page=5) | [![Bold letter chart](previews/Page-6.png)](https://muchi211.github.io/Safha-Naskh/specimens/SafhaNaskh-Readings.pdf?v=1.0.5#page=6) |
 
 ## Safha Honorifics · رموز الدعاء
 
