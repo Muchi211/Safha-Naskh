@@ -1,21 +1,22 @@
 SAFHA NASKH   /   نَسْخُ صَفْحَة
-v1.0.1   ·   Thin 100   /   Regular 400   /   Bold 700   +   Safha Honorifics
+v1.0.2   ·   Thin 100   /   Regular 400   /   Bold 700   +   Safha Honorifics
 
 دليل سريع
 فُكَّ الضغط عن الحزمة، ثم افتح ملف التجربة في المتصفّح لمعاينة الخط من دون تثبيته.
 احذف النسخ التجريبية القديمة من الخط قبل التثبيت، وثبّت ملفّات الخطوط الأربعة
 بامتداد TTF. اختر «نسخ صفحة» للمتن. قد يظهر الوزن الرفيع في قائمة الخطوط
-باسم «نسخ صفحة رفيع». فعّل البدائل السياقية لإظهار الوصلة في «فِي». تظهر الحاء في «مُحَمَّدٌ» و«رَحْمَةٌ» بصورتها العادية في الحالتين.
+باسم «نسخ صفحة رفيع». فعِّل البدائل السياقية لإظهار وصلة الميم بالحاء والجيم والخاء في «مُحَمَّدٌ» و«مُجَاهَدَةٌ» و«مُخْلِصٌ». عطِّلها لتجربة الوصلات المستوية.
+جرّب المجموعة الأسلوبية العاشرة لفتح عين الميم في «مُحَمَّدٌ».
 جرّب الوزن العادي للمتن، والرفيع للعناوين الكبيرة، والعريض للكتابة على الفيديو.
 انسخ رمز الدعاء من صفحة التجربة، وحدّده في مستندك بعد لصقه، ثم اختر له خطّ
 Safha Honorifics. عند التصدير إلى ملف PDF، ضمِّن الخطوط وراجع الرموز والحركات.
 عند نشر الرموز، أضف صيغة النسبة الواردة في آخر الدليل إلى صفحة الحقوق أو وصف المقطع.
 
 Start here
-Open Try-Safha-v1.0.1.html in your browser after extracting the ZIP. It works
+Open Try-Safha-v1.0.2.html in your browser after extracting the ZIP. It works
 offline without installation. The reading PDF is in the specimens folder.
-Open Alif & Dots to see the alif next to lām and the dots in بَيِّنَةٌ and يَقِينٌ.
-Use the Mīm and Ḥāʾ sample to compare the connected forms in مُحَمَّدٌ and أَحْمَدُ.
+Open Ḥarakāt to check vowels over dots, under letters and next to a shaddah.
+Use Mīm joins to compare مُحَمَّدٌ, مُجَاهَدَةٌ, مُخْلِصٌ and رَحْمَةٌ.
 Try ʿAyn and Ghayn, Hamzah, Yāʾ and All forms, or enter your own text. Switch weights, adjust
 spacing or use the dark caption preview to judge contrast.
 
@@ -28,8 +29,11 @@ and choose Install. On macOS, use Font Book. Reopen your application.
 Choose Safha Naskh for the Arabic text. Some applications list Thin separately
 as Safha Naskh Thin or نسخ صفحة رفيع. Choose Bold from the style menu.
 
-In v1.0.1, the standard ḥāʾ connection appears in مُحَمَّدٌ and رَحْمَةٌ.
-The middle and final forms of ʿayn and ghayn have full heads and the final forms have short, rounded tails.
+In v1.0.2, marks follow the strokes and dots in each form. Contextual
+alternates give محـ, مجـ and مخـ the same compact initial mīm. To open its
+head, select Open mīm in the tester or enable
+Stylistic Set 10 (ss10) in a desktop app. Keep contextual alternates enabled.
+Turn off contextual alternates for the flatter connection. You can still edit the vowels on each letter.
 
 Set a page or caption
 Use right-to-left Arabic composition, normal tracking, kerning and contextual
